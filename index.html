@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cake Shop - Premium Bakery</title>
+    <meta name="description" content="Order the most delicious and visually stunning cakes online. From Rainbow swirls to Black Forest classics.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            CAKE SHOP
+        </header>
+
+        <section class="cake-gallery">
+            <div class="cake-card">
+                <img src="color_cake.png" alt="Color Cake">
+                <p>Color Cake – Rs. 300</p>
+            </div>
+            <div class="cake-card">
+                <img src="brown_cake.png" alt="Brown Cake">
+                <p>Brown Cake – Rs. 200</p>
+            </div>
+            <div class="cake-card">
+                <img src="milky_cake.png" alt="Milky Cake">
+                <p>Milky Cake – Rs. 250</p>
+            </div>
+            <div class="cake-card">
+                <img src="black_forest_cake.png" alt="Black Forest Cake">
+                <p>Black Forest Cake – Rs. 350</p>
+            </div>
+        </section>
+
+        <section class="order-section">
+            <h2>Order Cake</h2>
+            
+            <div class="input-group">
+                <label for="color-qty">Color Cake(Quantity)</label>
+                <input type="number" id="color-qty" placeholder="0" min="0">
+            </div>
+
+            <div class="input-group">
+                <label for="brown-qty">Brown Cake(Quantity)</label>
+                <input type="number" id="brown-qty" placeholder="0" min="0">
+            </div>
+
+            <div class="input-group">
+                <label for="milky-qty">Milky Cake(Quantity)</label>
+                <input type="number" id="milky-qty" placeholder="0" min="0">
+            </div>
+
+            <div class="input-group">
+                <label for="black-forest-qty">Black Forest Cake(Quantity)</label>
+                <input type="number" id="black-forest-qty" placeholder="0" min="0">
+            </div>
+
+            <div class="btn-container">
+                <button class="btn-order" onclick="calculateBill()">Place Order</button>
+            </div>
+        </section>
+
+        <section class="bill-section" id="bill-display" style="display: none;">
+            <h3>Purchase Order Bill!!</h3>
+            <div class="total-container">
+                <div class="total-label">Total Price</div>
+                <div class="total-value" id="total-price">Rs.0</div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
